@@ -59,6 +59,10 @@ con contraseña hasta la noche). Su servidor (`backend-difu`) sirve JSON por ám
    JSON o el CSV a mano `prov, candidatura, votos, diputados, validos`). Avisa de las
    provincias sin escrutinio y saca el % escrutado: con poco escrutado no vale.
 Ensayado con 2023 en ese formato: las 52 provincias dan lo mismo que `censo ensayo`.
+En 2026 el JSON cambió (`porcCensoNocheEscrutado`; partidos con `codigo` y sin siglas, que salen del
+catálogo `nomenclator/getPartidosColorAgrup`, metido como primer elemento de la lista) y el
+`backend-difu` respondía también a curl con un User-Agent de navegador. Los del 29-N están en
+`datos/brutos/provisionales/g2026_provisionales_1819.json` (30-N, 100 % escrutado).
 
 ## Web
 

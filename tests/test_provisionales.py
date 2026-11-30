@@ -35,3 +35,14 @@ def test_lo_leido_sirve_a_la_noche():
     validos = d.groupby("prov").validos.first()
     p = pendientes(d, validos, validos * 0 + 5_000)
     assert p.iloc[0].prov == "17" and p.iloc[0].votos_que_faltan > 0
+
+
+def test_formato_de_2026_con_catalogo_de_siglas():
+    # A Coruña real del 29-N: el % escrutado cambia de nombre y los partidos solo traen
+    # código; las siglas salen del catálogo getPartidosColorAgrup que va en la misma lista
+    d = lee(Path(__file__).parent / "fixtures" / "provisionales_2026_coruna.json")
+    assert set(d.prov) == {"15"} and (d.escrutado == 100.0).all()
+    assert d.diputados.sum() == 8 and d.validos.iloc[0] == 733_009
+    assert {"PP", "B.N.G.", "VOX"} <= set(d.candidatura) and len(d) == 9  # sin los huecos "00"
+    votos = dict(zip(d.candidatura, d.votos))
+    assert dhondt(votos, 8, validos=733_009) == dict(zip(d.candidatura, d.diputados))

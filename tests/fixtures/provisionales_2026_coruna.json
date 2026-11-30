@@ -1,0 +1,334 @@
+[
+ {
+  "version": 12,
+  "elecciones": [
+   {
+    "eleccion": 2,
+    "convocatoria": {
+     "11-26": {
+      "partidos": {
+       "12": {
+        "nombre": "PODEMOS",
+        "siglas": "PODEMOS",
+        "agrupacion": "12",
+        "color": "#8A64E9"
+       },
+       "2": {
+        "nombre": "FRENTE OBRERO",
+        "siglas": "FO",
+        "agrupacion": "2",
+        "color": "#4d0c0f"
+       },
+       "3": {
+        "nombre": "SE ACABÓ LA FIESTA",
+        "siglas": "SALF",
+        "agrupacion": "3",
+        "color": "#9D4F2A"
+       },
+       "54": {
+        "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+        "siglas": "PSdeG-PSOE",
+        "agrupacion": "1",
+        "color": "#e11318"
+       },
+       "55": {
+        "nombre": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+        "siglas": "PCTG",
+        "agrupacion": "11",
+        "color": "#820505"
+       },
+       "56": {
+        "nombre": "BLOQUE NACIONALISTA GALEGO",
+        "siglas": "B.N.G.",
+        "agrupacion": "109",
+        "color": "#76b2e1"
+       },
+       "57": {
+        "nombre": "FRENTE AMPLIO-FRONTE AMPLA",
+        "siglas": "FRENTE AMPLIO-FRONTE AMPLA",
+        "agrupacion": "13",
+        "color": "#B8D856"
+       },
+       "6": {
+        "nombre": "VOX",
+        "siglas": "VOX",
+        "agrupacion": "6",
+        "color": "#1EC118"
+       },
+       "7": {
+        "nombre": "PARTIDO POPULAR",
+        "siglas": "PP",
+        "agrupacion": "7",
+        "color": "#0556a1"
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "scope": {
+   "codigo": "15",
+   "nombre": "A CORUÑA",
+   "nivel": 30,
+   "envio": 268,
+   "convocatoria": "11-26",
+   "escrutinio": {
+    "envio": 111,
+    "fecha": {
+     "pro": "2026-11-30T00:33:39.009+00:00",
+     "def": "2026-11-30T00:33:39.009+00:00"
+    },
+    "censoNocheEscrutado": {
+     "pro": 928107,
+     "def": 928107
+    },
+    "mesasEscrutadas": {
+     "pro": 1528,
+     "def": 1528
+    },
+    "votosValidos": {
+     "pro": 733009,
+     "def": 733009
+    },
+    "votosBlancos": {
+     "pro": 9758,
+     "def": 9758
+    },
+    "votosNulos": {
+     "pro": 7007,
+     "def": 7007
+    },
+    "votosPartidos": {
+     "pro": 723251,
+     "def": 723251
+    },
+    "votosTotales": {
+     "pro": 740016,
+     "def": 740016
+    },
+    "abstencion": {
+     "pro": 188091,
+     "def": 188091
+    },
+    "porcMesasEscrutadas": {
+     "pro": 100.0,
+     "def": 100.0
+    },
+    "porcCensoNocheEscrutado": {
+     "pro": 100.0,
+     "def": 100.0
+    },
+    "porcVotosBlancos": {
+     "pro": 1.33,
+     "def": 1.33
+    },
+    "porcVotosPartidos": {
+     "pro": 98.66,
+     "def": 98.66
+    },
+    "porcVotosNulos": {
+     "pro": 0.94,
+     "def": 0.94
+    },
+    "porcVotosValidos": {
+     "pro": 99.05,
+     "def": 99.05
+    },
+    "porcAbstencion": {
+     "pro": 20.26,
+     "def": 20.26
+    },
+    "participacion": {
+     "pro": 79.73,
+     "def": 79.73
+    },
+    "partidos": [
+     {
+      "codigo": "7",
+      "cargos": {
+       "pro": 4,
+       "def": 4
+      },
+      "votos": {
+       "pro": 304829,
+       "def": 304829
+      }
+     },
+     {
+      "codigo": "54",
+      "cargos": {
+       "pro": 2,
+       "def": 2
+      },
+      "votos": {
+       "pro": 201429,
+       "def": 201429
+      }
+     },
+     {
+      "codigo": "56",
+      "cargos": {
+       "pro": 2,
+       "def": 2
+      },
+      "votos": {
+       "pro": 135365,
+       "def": 135365
+      }
+     },
+     {
+      "codigo": "6",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 59774,
+       "def": 59774
+      }
+     },
+     {
+      "codigo": "57",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 12507,
+       "def": 12507
+      }
+     },
+     {
+      "codigo": "3",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 5735,
+       "def": 5735
+      }
+     },
+     {
+      "codigo": "12",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 1651,
+       "def": 1651
+      }
+     },
+     {
+      "codigo": "2",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 1451,
+       "def": 1451
+      }
+     },
+     {
+      "codigo": "55",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 510,
+       "def": 510
+      }
+     },
+     {
+      "codigo": "00",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 0,
+       "def": 0
+      }
+     },
+     {
+      "codigo": "00",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 0,
+       "def": 0
+      }
+     },
+     {
+      "codigo": "00",
+      "cargos": {
+       "pro": 0,
+       "def": 0
+      },
+      "votos": {
+       "pro": 0,
+       "def": 0
+      }
+     }
+    ],
+    "hayEmpate": {
+     "pro": false,
+     "def": false
+    },
+    "candidaturas": [],
+    "cargos": 8,
+    "cargosEleccion": null,
+    "alcaldes": null,
+    "partidoUltimoEscano": {
+     "codigo": "56",
+     "cargos": {
+      "pro": 2,
+      "def": 2
+     },
+     "votos": {
+      "pro": 135365,
+      "def": 135365
+     },
+     "porcentaje": {
+      "pro": 18.46,
+      "def": 18.46
+     },
+     "enfrentamiento": null,
+     "orden": 6,
+     "candidatos": [],
+     "partidosEnfrentamiento": null
+    },
+    "partidoCercano": {
+     "siglas": "PSdeG-PSOE",
+     "color": null,
+     "codigo": "54",
+     "cargos": {
+      "pro": 2,
+      "def": 2
+     },
+     "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "votos": {
+      "pro": 201429,
+      "def": 201429
+     },
+     "porcentaje": {
+      "pro": 27.47,
+      "def": 27.47
+     },
+     "orden": 1,
+     "votosFaltantes": 1619,
+     "porcentajeFaltante": 0.22,
+     "ajuste": 0
+    }
+   }
+  },
+  "mapa": []
+ }
+]
