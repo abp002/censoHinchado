@@ -71,7 +71,10 @@ def test_construye_la_pagina_entera(tmp_path):
     assert len(datos["pueblos"]) == len(pd.read_csv(SALIDAS / "pueblos_senalados.csv"))
     assert not re.search(r"\bnan\b", pagina, re.I)
     assert (tmp_path / "app.js").exists() and (tmp_path / "style.css").exists()
-    assert "resultados provisionales de esa noche" in pagina  # sin provisionales, el aviso
+    if (SALIDAS / "noche_pendientes_cera.csv").exists():  # con provisionales, la tabla
+        assert "Votos que le faltan" in pagina
+    else:  # antes de la noche, el aviso
+        assert "resultados provisionales de esa noche" in pagina
 
 
 def test_la_noche_ensena_los_escanos_pendientes(tmp_path):
